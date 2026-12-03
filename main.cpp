@@ -99,7 +99,7 @@ std::vector<LibRet> buildLib(const std::string &libName,
           sh << "#!/bin/bash\n" //
              << lib.postClone;
         }
-        execShowCmd("bash -c \"cd", repoDir, "&& ./postClone.sh\"");
+        execShowCmd("bash -c \"cd", repoDir, "&& bash ./postClone.sh\"");
       }
     }
     makeDir(".coddle/a");
